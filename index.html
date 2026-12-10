@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stuart Restaurante e Lancheria | Almoço, xis e lanches no Porto Seco, Porto Alegre</title>
+<meta name="description" content="Desde 2016 na Av. Plínio Kroeff, 1975, Porto Seco. Marmitex, xis, dogs, hambúrguer e picados. Cardápio completo com preços e pedido online.">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Stuart Restaurante e Lancheria">
+<meta property="og:description" content="Bora comer um lanche? Almoço e lanches no Porto Seco desde 2016.">
+<meta property="og:image" content="img/logo-stuart.png">
+<link rel="icon" href="img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Stuart Restaurante e Lancheria","foundingDate":"2016","servesCuisine":["Brasileira","Lanches","Xis"],"priceRange":"R$ 20–40","telephone":"+55 51 98683-2917","image":"img/logo-stuart.png",
+"menu":"https://pedido.anota.ai/loja/stuartrestaurante",
+"address":{"@type":"PostalAddress","streetAddress":"Av. Plínio Kroeff, 1975","addressLocality":"Porto Alegre","addressRegion":"RS","postalCode":"91150-170","addressCountry":"BR"},
+"paymentAccepted":"Dinheiro, cartão de crédito e débito, PIX, vale-refeição",
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.4","reviewCount":"298"}}
+</script>
+<style>
+/* Bold design system adaptado às cores reais da marca:
+   superfície #111111, laranja do cartaz #D66F08, vermelho do letreiro #C8261B, dourado do aro #C9A15A.
+   Archivo Black + Archivo; grid 4/8/12/16/24/32; alvos de 44px+; foco visível; reduced motion. */
+:root{
+  --surface:#111111;--surface-2:#1C1C1C;--surface-3:#262626;
+  --primary:#D66F08;--primary-hover:#E98419;--primary-tint:#FCEBD9;
+  --danger:#C8261B;--gold:#C9A15A;
+  --paper:#FFFFFF;--paper-2:#F6F3EF;
+  --text:#111827;--text-soft:#4B5563;--text-inv:#F5F5F4;--text-inv-soft:#B8B3AE;
+  --line:#E5E0DA;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;
+  --r:14px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{margin:0;background:var(--paper);color:var(--text);font:17px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:.98;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(36px,5.2vw,64px);text-transform:uppercase}
+h3{font-size:22px;line-height:1.1}
+p{margin:0}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,var(--s4))}
+.band{padding-block:clamp(64px,9vw,120px)}
+.soft{color:var(--text-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:52px;padding:0 var(--s5);border-radius:var(--r);font-weight:800;font-size:17px;text-decoration:none;border:2px solid transparent;transition:background .15s,transform .1s,border-color .15s;cursor:pointer;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--primary);color:var(--surface)}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-dark{background:var(--surface);color:var(--text-inv)}
+.btn-dark:hover{background:var(--surface-3)}
+.btn-ghost{border-color:currentColor;color:inherit}
+.btn-ghost:hover{background:rgba(127,127,127,.14)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:30;background:var(--surface);color:var(--text-inv);border-bottom:1px solid #232323}
+.nav .wrap{display:flex;align-items:center;gap:var(--s5);height:72px}
+.brand{display:flex;align-items:center;gap:var(--s3);text-decoration:none;white-space:nowrap}
+.brand img{width:52px;height:52px}
+.brand b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:20px;line-height:1;letter-spacing:.01em}
+.brand b small{display:block;font-family:"Archivo",sans-serif;font-weight:600;font-size:12px;color:var(--gold);margin-top:4px;letter-spacing:.02em}
+.menu{display:flex;gap:var(--s5);margin-left:auto;font-weight:600;font-size:15.5px}
+.menu a{white-space:nowrap;text-decoration:none;color:var(--text-inv-soft);padding:var(--s3) 0}
+.menu a:hover{color:var(--text-inv)}
+.nav .btn{min-height:44px;font-size:15.5px;padding:0 var(--s4)}
+@media(max-width:980px){.menu{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:400px){.nav .btn{display:none}}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(86dvh,760px);background:var(--surface);color:var(--text-inv)}
+.hero .copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,6vw,96px) clamp(24px,4vw,64px) clamp(48px,6vw,96px) max(5vw,calc((100vw - 1240px)/2 + 5vw))}
+.hero .seal{width:clamp(88px,8vw,112px);height:auto;margin-bottom:var(--s5)}
+.hero h1{font-size:clamp(50px,6.2vw,92px);text-transform:uppercase;line-height:.9}
+.hero h1 span{display:block;color:var(--primary)}
+.hero .lead{margin-top:var(--s5);font-size:19px;max-width:40ch;color:var(--text-inv-soft)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s6)}
+.hero .pic{position:relative;background:#E07004;overflow:hidden}
+.hero .pic img{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 22%);mask-image:linear-gradient(to bottom,transparent,#000 22%)}
+.hero .badge{position:absolute;right:var(--s5);top:var(--s5);background:var(--surface);color:var(--text-inv);border-radius:var(--r);padding:var(--s3) var(--s4);display:flex;align-items:center;gap:var(--s3)}
+.hero .badge b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:32px;color:var(--primary);line-height:1}
+.hero .badge span{font-size:14px;line-height:1.3;color:var(--text-inv-soft)}
+.hero .badge span i{font-style:normal;color:var(--gold);letter-spacing:2px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.hero .pic{aspect-ratio:1/1;max-height:70vh;order:-1}.hero .badge{right:var(--s4);top:var(--s4)}.hero .copy{padding:40px max(5vw,16px) 56px}.hero .seal{display:none}}
+
+/* STRIP */
+.strip{background:var(--primary);color:var(--surface)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip div{padding:var(--s5) var(--s4);border-left:2px solid rgba(17,17,17,.2)}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(19px,2.1vw,25px);line-height:1.05;text-transform:uppercase}
+.strip span{font-size:15px;font-weight:600}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0;padding-left:0}.strip div:nth-child(n+3){border-top:2px solid rgba(17,17,17,.2)}.strip div:nth-child(2n){padding-right:0}}
+
+/* ALMOÇO */
+.lunch{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:start}
+.mx{margin-top:var(--s6);border-top:3px solid var(--surface)}
+.mx div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--s4);padding:var(--s5) 0;border-bottom:1px solid var(--line)}
+.mx h3{font-size:clamp(21px,2.4vw,28px);text-transform:uppercase}
+.mx small{display:block;font-family:"Archivo",sans-serif;font-size:15px;color:var(--text-soft);font-weight:500;margin-top:var(--s1);text-transform:none;letter-spacing:0}
+.mx b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1;white-space:nowrap}
+.mx b sup{font-size:.42em;vertical-align:top;margin-right:3px}
+.fri{background:var(--danger);color:#fff;border-radius:20px;padding:clamp(28px,3.5vw,44px);display:flex;flex-direction:column;gap:var(--s4)}
+.fri .tag{align-self:flex-start;background:var(--surface);font-weight:800;font-size:14px;padding:6px 12px;border-radius:8px}
+.fri h3{font-size:clamp(32px,3.6vw,46px);text-transform:uppercase}
+.fri p{color:#FFE2DE}
+.fri blockquote{margin:var(--s2) 0 0;padding:var(--s4) var(--s5);background:rgba(0,0,0,.2);border-radius:var(--r);font-weight:600}
+.fri cite{display:block;margin-top:var(--s2);font-style:normal;font-size:14px;color:#FFD0CA;font-weight:500}
+@media(max-width:860px){.lunch{grid-template-columns:1fr}}
+
+/* COMBOS */
+.cb{background:var(--surface);color:var(--text-inv)}
+.cb .soft{color:var(--text-inv-soft)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:var(--s4)}
+.combos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);margin-top:var(--s6)}
+.combo{background:var(--surface-2);border:1px solid #2C2C2C;border-radius:18px;padding:var(--s5);display:flex;flex-direction:column;gap:var(--s2);transition:border-color .15s}
+.combo:hover{border-color:var(--primary)}
+.combo .off{align-self:flex-start;background:var(--primary);color:var(--surface);font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px}
+.combo h3{font-size:22px;text-transform:uppercase;margin-top:var(--s2)}
+.combo p{font-size:15px;color:var(--text-inv-soft)}
+.combo .pr{margin-top:auto;padding-top:var(--s4);display:flex;align-items:baseline;gap:var(--s3)}
+.combo .pr s{color:#8A847E;font-size:15px}
+.combo .pr b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:34px;line-height:1;white-space:nowrap;color:var(--primary)}
+@media(max-width:980px){.combos{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.combos{grid-template-columns:1fr}}
+
+/* CARDÁPIO */
+.menu-sec{background:var(--paper-2)}
+.tools{position:sticky;top:72px;z-index:20;background:var(--paper-2);padding:var(--s4) 0 var(--s3);margin-top:var(--s5);border-bottom:1px solid var(--line)}
+.search{position:relative;max-width:520px}
+.search input{width:100%;min-height:52px;font:inherit;font-size:16px;padding:0 var(--s4) 0 48px;border:2px solid var(--line);border-radius:var(--r);background:#fff;color:var(--text);-webkit-appearance:none;appearance:none}
+.search input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(214,111,8,.2)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--text-soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cats{display:flex;gap:var(--s2);overflow-x:auto;margin-top:var(--s3);padding-bottom:var(--s1);scrollbar-width:thin}
+.cats a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s4);border-radius:999px;background:#fff;border:2px solid var(--line);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;transition:border-color .15s,background .15s}
+.cats a:hover{border-color:var(--surface)}
+.cats a.on{background:var(--surface);border-color:var(--surface);color:var(--text-inv)}
+.cat{margin-top:var(--s6)}
+.cat h3{font-size:clamp(26px,3vw,34px);text-transform:uppercase;display:flex;align-items:center;gap:var(--s3)}
+.cat h3 span{font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;background:var(--primary);color:var(--surface);border-radius:999px;padding:2px 10px;letter-spacing:0}
+.cat ul{list-style:none;padding:0;margin:var(--s4) 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3)}
+.cat li{display:flex;justify-content:space-between;gap:var(--s4);align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:var(--s4) var(--s5);transition:border-color .15s}
+.cat li:hover{border-color:var(--primary)}
+.cat .nm{flex:1}
+.cat .nm strong{display:block;font-weight:800;font-size:17px;line-height:1.3}
+.cat .nm small{display:block;font-size:14.5px;color:var(--text-soft);line-height:1.45;margin-top:var(--s1)}
+.cat li>b{flex:none;white-space:nowrap;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:18px;line-height:1.3;text-align:right}
+.cat li>b.promo{color:var(--danger);display:flex;flex-direction:column;align-items:flex-end}
+.cat li>b.promo s{font-family:"Archivo",sans-serif;font-weight:500;font-size:13px;color:#8A847E}
+.cat li>b.ask{font-family:"Archivo",sans-serif;font-weight:600;font-size:15px;color:var(--text-soft)}
+.cat[hidden],.cat li[hidden]{display:none}
+.empty{margin-top:var(--s6);padding:var(--s6);border-radius:var(--r);background:#fff;border:2px dashed var(--line);text-align:center}
+.empty[hidden]{display:none}
+.note{margin-top:var(--s5);font-size:14.5px;color:var(--text-soft)}
+@media(max-width:760px){.cat ul{grid-template-columns:1fr}.cat li{padding:var(--s4)}}
+
+/* PAGAMENTO */
+.pay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s4);border-radius:var(--r);background:var(--paper-2);font-weight:700;font-size:15.5px}
+.chips span.k{background:var(--surface);color:var(--text-inv)}
+@media(max-width:860px){.pay{grid-template-columns:1fr}}
+
+/* AVALIAÇÕES */
+.rv{background:var(--primary);color:var(--surface)}
+.score{display:flex;align-items:flex-end;gap:var(--s3)}
+.score .n{font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(80px,11vw,140px);line-height:.8}
+.score .st{font-size:22px;letter-spacing:3px}
+.score .t{font-weight:600}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin-top:var(--s6)}
+.quotes figure{margin:0;padding:var(--s5);border-radius:18px;background:var(--surface);color:var(--text-inv);display:flex;flex-direction:column;gap:var(--s4)}
+.quotes blockquote{margin:0;font-size:19px;line-height:1.45;font-weight:600}
+.quotes figcaption{margin-top:auto;font-size:15px;color:var(--text-inv-soft)}
+.quotes figcaption b{color:var(--primary)}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+
+/* ONDE */
+.onde{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.onde dl{margin:var(--s6) 0 0;display:grid;gap:var(--s5)}
+.onde dt{font-size:14px;font-weight:700;color:var(--text-soft)}
+.onde dd{margin:var(--s1) 0 0;font-size:20px;font-weight:700;line-height:1.4}
+.onde dd a{text-decoration:none;border-bottom:3px solid var(--primary)}
+.onde .cta{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s6)}
+.mapcard{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--surface);text-decoration:none;color:#fff}
+.mapcard>svg{position:absolute;inset:0;width:100%;height:100%}
+.mapcard .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-86%);display:grid;justify-items:center}
+.mapcard .pin img{width:72px;height:72px}
+.mapcard .open{position:absolute;left:var(--s5);bottom:var(--s5);font-weight:800;color:var(--primary)}
+.mapcard:hover .open{text-decoration:underline}
+@media(max-width:860px){.onde{grid-template-columns:1fr}}
+
+/* FOOTER + FAB */
+.foot{background:var(--surface);color:var(--text-inv-soft);padding-block:var(--s6) 104px;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s5);align-items:center}
+.foot .brand{color:var(--text-inv)}
+.foot a{color:var(--text-inv)}
+.fab{position:fixed;right:var(--s4);bottom:var(--s4);z-index:40;display:none;align-items:center;gap:var(--s2);min-height:52px;background:#25D366;color:#073B1C;font-weight:800;text-decoration:none;padding:0 var(--s5);border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(max-width:980px){.fab{display:inline-flex}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Stuart Restaurante e Lancheria, início"><img src="img/logo-stuart.png" alt="" width="52" height="52"><b>STUART<small>Restaurante e Lancheria</small></b></a>
+    <nav class="menu" aria-label="Seções"><a href="#almoco">Almoço</a><a href="#combos">Combos</a><a href="#cardapio">Cardápio</a><a href="#pagamento">Pagamento</a><a href="#onde">Onde estamos</a></nav>
+    <a class="btn btn-primary" href="https://pedido.anota.ai/loja/stuartrestaurante" target="_blank" rel="noopener">Pedir online</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="copy">
+    <img class="seal" src="img/logo-stuart.png" alt="Selo Stuart Restaurante e Lancheria, desde 2016" width="132" height="132">
+    <h1>Bora comer um <span>lanche?</span></h1>
+    <p class="lead">Almoço caprichado, xis, dogs, hambúrguer e picados no Porto Seco. Pra comer aqui, levar ou receber em casa.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://pedido.anota.ai/loja/stuartrestaurante" target="_blank" rel="noopener">Pedir online</a>
+      <a class="btn btn-ghost" href="#cardapio">Ver cardápio</a>
+    </div>
+  </div>
+  <div class="pic">
+    <img src="img/burger-cartaz.jpg" alt="Hambúrguer com alface, tomate, cebola, carne, picles e maionese">
+    <div class="badge"><b>4,4</b><span><i>★★★★★</i><br>298 avaliações no Google</span></div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap">
+  <div><b>Desde 2016</b><span>na Plínio Kroeff</span></div>
+  <div><b>Almoço e noite</b><span>fecha às 15h, volta às 18h</span></div>
+  <div><b>Aceita vale</b><span>VR, Ticket, Sodexo, Alelo</span></div>
+  <div><b>Entrega</b><span>pedido mínimo R$ 15</span></div>
+</div></div>
+
+<section class="band" id="almoco">
+  <div class="wrap lunch">
+    <div>
+      <h2>Almoço de verdade</h2>
+      <p class="soft" style="margin-top:var(--s4);max-width:48ch">Ponto do pessoal das empresas do Porto Seco na hora do almoço. Marmitex pra levar ou comer na hora.</p>
+      <div class="mx">
+        <div><h3>Marmitex Econômico<small>1 carne e 4 acompanhamentos</small></h3><b><sup>R$</sup>16</b></div>
+        <div><h3>Marmitex 1 Carne<small>Com os acompanhamentos do dia</small></h3><b><sup>R$</sup>20</b></div>
+        <div><h3>Marmitex 2 Carnes<small>Para quem chega com fome</small></h3><b><sup>R$</sup>24</b></div>
+      </div>
+    </div>
+    <aside class="fri">
+      <span class="tag">Sexta-feira</span>
+      <h3>Sexta é dia de churrasco</h3>
+      <p>No almoço de sexta tem churrasco, para fechar a semana do jeito gaúcho.</p>
+      <blockquote>“Comida muito boa, atendimento top, na sexta serve churrasco, carne macia e deliciosa.”<cite>Fabio F., no Google</cite></blockquote>
+    </aside>
+  </div>
+</section>
+
+<section class="band cb" id="combos">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Combos com desconto</h2><p class="soft" style="margin-top:var(--s3);max-width:50ch">Preços promocionais da loja online. Do combo kids ao combo da família.</p></div>
+      <a class="btn btn-primary" href="https://pedido.anota.ai/loja/stuartrestaurante" target="_blank" rel="noopener">Pedir um combo</a>
+    </div>
+    <div class="combos">
+      <article class="combo"><span class="off">economize R$ 14</span><h3>Super Família</h3><p>5 xis carne ou frango e refri 2 litros</p><div class="pr"><s>R$ 129</s><b>R$ 115</b></div></article>
+      <article class="combo"><span class="off">economize R$ 10</span><h3>Família</h3><p>4 hambúrgueres, fritas e refri 2 litros</p><div class="pr"><s>R$ 109</s><b>R$ 99</b></div></article>
+      <article class="combo"><span class="off">economize R$ 14</span><h3>Casal</h3><p>2 hambúrgueres, fritas, calabresa e refri 600ml</p><div class="pr"><s>R$ 89</s><b>R$ 75</b></div></article>
+      <article class="combo"><span class="off">economize R$ 5</span><h3>Xis Tudo</h3><p>Xis Tudo, fritas e refri 600ml</p><div class="pr"><s>R$ 54</s><b>R$ 49</b></div></article>
+    </div>
+    <p class="soft" style="margin-top:var(--s5);font-size:15px">Os 10 combos estão no cardápio abaixo. Xis carne, frango, calabresa e vegetariano saem por R$ 19,99.</p>
+  </div>
+</section>
+
+<section class="band menu-sec" id="cardapio">
+  <div class="wrap">
+    <div class="head">
+      <h2>Cardápio completo</h2>
+      <a class="btn btn-dark" href="https://pedido.anota.ai/loja/stuartrestaurante" target="_blank" rel="noopener">Pedir online</a>
+    </div>
+    <div class="tools">
+      <div class="search">
+        <label class="sr" for="q">Buscar no cardápio</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="q" type="search" placeholder="Buscar: xis, calabresa, pastel..." autocomplete="off">
+      </div>
+<nav class="cats" aria-label="Categorias do cardápio">
+<a href="#c-almoco">Prato do dia</a>
+<a href="#c-refeicoes">Refeições</a>
+<a href="#c-xis">Xis</a>
+<a href="#c-dogs">Dogs</a>
+<a href="#c-burger">Hambúrguer</a>
+<a href="#c-salgados">Salgados e pastéis</a>
+<a href="#c-petiscos">Petiscos</a>
+<a href="#c-combos">Combos</a>
+<a href="#c-bebidas">Bebidas</a>
+<a href="#c-extras">Porções individuais e sobremesas</a>
+<a href="#c-bomboniere">Bomboniere</a>
+</nav>
+    </div>
+<section class="cat" id="c-almoco"><h3>Prato do dia <span>3</span></h3><ul>
+<li data-q="marmitex econômico 1 carne e 4 acompanhamentos prato do dia"><span class="nm"><strong>Marmitex Econômico</strong><small>1 carne e 4 acompanhamentos</small></span><b>R$ 16,00</b></li>
+<li data-q="marmitex 1 carne  prato do dia"><span class="nm"><strong>Marmitex 1 Carne</strong></span><b>R$ 20,00</b></li>
+<li data-q="marmitex 2 carnes  prato do dia"><span class="nm"><strong>Marmitex 2 Carnes</strong></span><b>R$ 24,00</b></li>
+</ul></section>
+<section class="cat" id="c-refeicoes"><h3>Refeições <span>12</span></h3><ul>
+<li data-q="à la minuta frango arroz, feijão, fritas, filé de frango, ovo e salada refeições"><span class="nm"><strong>À la minuta Frango</strong><small>Arroz, feijão, fritas, filé de frango, ovo e salada</small></span><b>R$ 24,00</b></li>
+<li data-q="à la minuta calabresa arroz, feijão, fritas, calabresa, ovo e salada refeições"><span class="nm"><strong>À la minuta Calabresa</strong><small>Arroz, feijão, fritas, calabresa, ovo e salada</small></span><b>R$ 26,00</b></li>
+<li data-q="à la minuta carne arroz, feijão, fritas, bife bovino, ovo e salada refeições"><span class="nm"><strong>À la minuta Carne</strong><small>Arroz, feijão, fritas, bife bovino, ovo e salada</small></span><b>R$ 28,00</b></li>
+<li data-q="à la minuta coração arroz, feijão, fritas, coração de frango, ovo e salada refeições"><span class="nm"><strong>À la minuta Coração</strong><small>Arroz, feijão, fritas, coração de frango, ovo e salada</small></span><b>R$ 30,00</b></li>
+<li data-q="à la minuta chuleta arroz, feijão, fritas, chuleta bovina, ovo e salada refeições"><span class="nm"><strong>À la minuta Chuleta</strong><small>Arroz, feijão, fritas, chuleta bovina, ovo e salada</small></span><b>R$ 32,00</b></li>
+<li data-q="strogonoff de carne arroz, strogonoff e batata palha refeições"><span class="nm"><strong>Strogonoff de Carne</strong><small>Arroz, strogonoff e batata palha</small></span><b>R$ 24,00</b></li>
+<li data-q="massa bolonhesa massa, molho bolonhesa, queijo e tempero verde refeições"><span class="nm"><strong>Massa Bolonhesa</strong><small>Massa, molho bolonhesa, queijo e tempero verde</small></span><b>R$ 24,00</b></li>
+<li data-q="massa strogonoff massa com molho de strogonoff de carne refeições"><span class="nm"><strong>Massa Strogonoff</strong><small>Massa com molho de strogonoff de carne</small></span><b>R$ 24,00</b></li>
+<li data-q="massa parmegiana frango massa, filé de frango, presunto, queijo e molho refeições"><span class="nm"><strong>Massa Parmegiana Frango</strong><small>Massa, filé de frango, presunto, queijo e molho</small></span><b>R$ 26,00</b></li>
+<li data-q="massa parmegiana carne massa, bife bovino, presunto, queijo e molho refeições"><span class="nm"><strong>Massa Parmegiana Carne</strong><small>Massa, bife bovino, presunto, queijo e molho</small></span><b>R$ 28,00</b></li>
+<li data-q="parmegiana frango arroz, feijão, fritas, filé de frango, presunto, queijo, molho e salada refeições"><span class="nm"><strong>Parmegiana Frango</strong><small>Arroz, feijão, fritas, filé de frango, presunto, queijo, molho e salada</small></span><b>R$ 32,00</b></li>
+<li data-q="parmegiana carne arroz, feijão, fritas, bife bovino, presunto, queijo, molho e salada refeições"><span class="nm"><strong>Parmegiana Carne</strong><small>Arroz, feijão, fritas, bife bovino, presunto, queijo, molho e salada</small></span><b>R$ 34,00</b></li>
+</ul></section>
+<section class="cat" id="c-xis"><h3>Xis <span>10</span></h3><ul>
+<li data-q="xis vegetariano anéis de cebola, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Vegetariano</strong><small>Anéis de cebola, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b class="promo"><s>R$ 20,00</s>R$ 19,99</b></li>
+<li data-q="xis frango iscas de frango, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Frango</strong><small>Iscas de frango, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b class="promo"><s>R$ 22,00</s>R$ 19,99</b></li>
+<li data-q="xis carne hambúrguer de carne, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Carne</strong><small>Hambúrguer de carne, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b class="promo"><s>R$ 24,00</s>R$ 19,99</b></li>
+<li data-q="xis calabresa calabresa grelhada, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Calabresa</strong><small>Calabresa grelhada, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b class="promo"><s>R$ 26,00</s>R$ 19,99</b></li>
+<li data-q="xis bacon bacon em cubos, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Bacon</strong><small>Bacon em cubos, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b>R$ 28,00</b></li>
+<li data-q="xis strogonoff strogonoff de carne, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Strogonoff</strong><small>Strogonoff de carne, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b>R$ 30,00</b></li>
+<li data-q="xis coração coração de frango, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Coração</strong><small>Coração de frango, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b>R$ 32,00</b></li>
+<li data-q="xis filé iscas de filé, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Filé</strong><small>Iscas de filé, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b>R$ 34,00</b></li>
+<li data-q="xis duplo 2 hambúrgueres de carne, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Duplo</strong><small>2 hambúrgueres de carne, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b>R$ 36,00</b></li>
+<li data-q="xis tudo iscas de carne, frango, calabresa, bacon e coração, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese xis"><span class="nm"><strong>Xis Tudo</strong><small>Iscas de carne, frango, calabresa, bacon e coração, ovo, queijo, tomate, alface, milho, ervilha, catchup, mostarda e maionese</small></span><b>R$ 38,00</b></li>
+</ul></section>
+<section class="cat" id="c-dogs"><h3>Dogs <span>8</span></h3><ul>
+<li data-q="dog aberto simples 20cm tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e queijo ralado dogs"><span class="nm"><strong>Dog Aberto Simples 20cm</strong><small>Tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e queijo ralado</small></span><b>R$ 16,00</b></li>
+<li data-q="dog aberto duplo 30cm tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda, maionese e queijo ralado dogs"><span class="nm"><strong>Dog Aberto Duplo 30cm</strong><small>Tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda, maionese e queijo ralado</small></span><b>R$ 22,00</b></li>
+<li data-q="dog simples prensado 20cm tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese dogs"><span class="nm"><strong>Dog Simples Prensado 20cm</strong><small>Tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese</small></span><b>R$ 17,00</b></li>
+<li data-q="dog duplo prensado 30cm tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese dogs"><span class="nm"><strong>Dog Duplo Prensado 30cm</strong><small>Tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese</small></span><b>R$ 24,00</b></li>
+<li data-q="dog linguiça 20cm tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese dogs"><span class="nm"><strong>Dog Linguiça 20cm</strong><small>Tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese</small></span><b>R$ 18,00</b></li>
+<li data-q="dog duplo linguiça 30cm tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese dogs"><span class="nm"><strong>Dog Duplo Linguiça 30cm</strong><small>Tomate, cebola, milho, ervilha, batata palha, molho de tomate, catchup, mostarda e maionese</small></span><b>R$ 26,00</b></li>
+<li data-q="dog entreveiro 20cm tomate, cebola, batata palha, queijo e mix de carnes (alcatra, bacon, coração, calabresa e frango) dogs"><span class="nm"><strong>Dog Entreveiro 20cm</strong><small>Tomate, cebola, batata palha, queijo e mix de carnes (alcatra, bacon, coração, calabresa e frango)</small></span><b>R$ 27,00</b></li>
+<li data-q="dog entreveiro 30cm tomate, cebola, batata palha, queijo e mix de carnes (alcatra, bacon, coração, calabresa e frango) dogs"><span class="nm"><strong>Dog Entreveiro 30cm</strong><small>Tomate, cebola, batata palha, queijo e mix de carnes (alcatra, bacon, coração, calabresa e frango)</small></span><b>R$ 35,00</b></li>
+</ul></section>
+<section class="cat" id="c-burger"><h3>Hambúrguer <span>4</span></h3><ul>
+<li data-q="burguer carne tomate, alface, cebola, queijo e maionese artesanal hambúrguer"><span class="nm"><strong>Burguer Carne</strong><small>Tomate, alface, cebola, queijo e maionese artesanal</small></span><b>R$ 20,00</b></li>
+<li data-q="burguer carne e calabresa tomate, alface, cebola, queijo e maionese artesanal hambúrguer"><span class="nm"><strong>Burguer Carne e Calabresa</strong><small>Tomate, alface, cebola, queijo e maionese artesanal</small></span><b>R$ 24,00</b></li>
+<li data-q="burguer carne e bacon tomate, alface, cebola, queijo e maionese artesanal hambúrguer"><span class="nm"><strong>Burguer Carne e Bacon</strong><small>Tomate, alface, cebola, queijo e maionese artesanal</small></span><b>R$ 26,00</b></li>
+<li data-q="burguer duplo carne tomate, alface, cebola, queijo e maionese artesanal hambúrguer"><span class="nm"><strong>Burguer Duplo Carne</strong><small>Tomate, alface, cebola, queijo e maionese artesanal</small></span><b>R$ 28,00</b></li>
+</ul></section>
+<section class="cat" id="c-salgados"><h3>Salgados e pastéis <span>15</span></h3><ul>
+<li data-q="enroladinho de salsicha  salgados e pastéis"><span class="nm"><strong>Enroladinho de Salsicha</strong></span><b>R$ 8,00</b></li>
+<li data-q="torrada simples pão, maionese, presunto e queijo salgados e pastéis"><span class="nm"><strong>Torrada Simples</strong><small>Pão, maionese, presunto e queijo</small></span><b>R$ 12,00</b></li>
+<li data-q="torrada com ovo pão, maionese, 2 ovos, presunto e queijo salgados e pastéis"><span class="nm"><strong>Torrada com Ovo</strong><small>Pão, maionese, 2 ovos, presunto e queijo</small></span><b>R$ 16,00</b></li>
+<li data-q="pastel frango e ovo  salgados e pastéis"><span class="nm"><strong>Pastel Frango e Ovo</strong></span><b>R$ 12,00</b></li>
+<li data-q="pastel carne e ovo  salgados e pastéis"><span class="nm"><strong>Pastel Carne e Ovo</strong></span><b>R$ 12,00</b></li>
+<li data-q="pastel frango com catupiry  salgados e pastéis"><span class="nm"><strong>Pastel Frango com Catupiry</strong></span><b>R$ 14,00</b></li>
+<li data-q="pastel carne e queijo  salgados e pastéis"><span class="nm"><strong>Pastel Carne e Queijo</strong></span><b>R$ 14,00</b></li>
+<li data-q="pastel calabresa e queijo  salgados e pastéis"><span class="nm"><strong>Pastel Calabresa e Queijo</strong></span><b>R$ 14,00</b></li>
+<li data-q="pastel de queijo  salgados e pastéis"><span class="nm"><strong>Pastel de Queijo</strong></span><b>R$ 14,00</b></li>
+<li data-q="pastel chocolate preto  salgados e pastéis"><span class="nm"><strong>Pastel Chocolate Preto</strong></span><b>R$ 15,00</b></li>
+<li data-q="pastel chocolate branco  salgados e pastéis"><span class="nm"><strong>Pastel Chocolate Branco</strong></span><b>R$ 15,00</b></li>
+<li data-q="pastel stikadinho  salgados e pastéis"><span class="nm"><strong>Pastel Stikadinho</strong></span><b>R$ 15,00</b></li>
+<li data-q="pastel napolitano  salgados e pastéis"><span class="nm"><strong>Pastel Napolitano</strong></span><b>R$ 15,00</b></li>
+<li data-q="pastel negresco  salgados e pastéis"><span class="nm"><strong>Pastel Negresco</strong></span><b>R$ 15,00</b></li>
+<li data-q="pastel chocolate branco com cookies  salgados e pastéis"><span class="nm"><strong>Pastel Chocolate Branco com Cookies</strong></span><b>R$ 15,00</b></li>
+</ul></section>
+<section class="cat" id="c-petiscos"><h3>Petiscos <span>11</span></h3><ul>
+<li data-q="anéis de cebola 250g  petiscos"><span class="nm"><strong>Anéis de Cebola 250g</strong></span><b>R$ 20,00</b></li>
+<li data-q="fritas média 400g  petiscos"><span class="nm"><strong>Fritas Média 400g</strong></span><b>R$ 20,00</b></li>
+<li data-q="fritas grande 675g  petiscos"><span class="nm"><strong>Fritas Grande 675g</strong></span><b>R$ 28,00</b></li>
+<li data-q="calabresa com fritas 450g de fritas, 350g de calabresa, maionese caseira e farofa temperada petiscos"><span class="nm"><strong>Calabresa com Fritas</strong><small>450g de fritas, 350g de calabresa, maionese caseira e farofa temperada</small></span><b>R$ 40,00</b></li>
+<li data-q="coração com fritas 450g de fritas, 350g de coração, maionese caseira e farofa temperada petiscos"><span class="nm"><strong>Coração com Fritas</strong><small>450g de fritas, 350g de coração, maionese caseira e farofa temperada</small></span><b>R$ 45,00</b></li>
+<li data-q="picado mini polenta frita, anéis de cebola, fritas, calabresa, coração e frango. serve 1 a 2 pessoas petiscos"><span class="nm"><strong>Picado Mini</strong><small>Polenta frita, anéis de cebola, fritas, calabresa, coração e frango. Serve 1 a 2 pessoas</small></span><b>R$ 49,00</b></li>
+<li data-q="picado colonial médio iscas de alcatra, coração, frango e calabresa, fritas, queijo, pepino, azeitona, cebolinha e ovo de codorna, com maionese caseira e farofa. serve 2 a 3 pessoas petiscos"><span class="nm"><strong>Picado Colonial Médio</strong><small>Iscas de alcatra, coração, frango e calabresa, fritas, queijo, pepino, azeitona, cebolinha e ovo de codorna, com maionese caseira e farofa. Serve 2 a 3 pessoas</small></span><b>R$ 69,00</b></li>
+<li data-q="picado premium picanha, calabresa, polenta ou fritas e anéis de cebola, com maionese caseira e farofa. serve 2 a 3 pessoas petiscos"><span class="nm"><strong>Picado Premium</strong><small>Picanha, calabresa, polenta ou fritas e anéis de cebola, com maionese caseira e farofa. Serve 2 a 3 pessoas</small></span><b>R$ 79,00</b></li>
+<li data-q="picadão colonial grande iscas de alcatra, coração, frango e calabresa, fritas, queijo, pepino, azeitona, cebolinha e ovo de codorna, com maionese caseira e farofa. serve 3 a 4 pessoas petiscos"><span class="nm"><strong>Picadão Colonial Grande</strong><small>Iscas de alcatra, coração, frango e calabresa, fritas, queijo, pepino, azeitona, cebolinha e ovo de codorna, com maionese caseira e farofa. Serve 3 a 4 pessoas</small></span><b>R$ 89,00</b></li>
+<li data-q="picadão master picanha, iscas de alcatra, coração, frango e calabresa, fritas, polenta, queijo, pepino, azeitona, cebolinha e ovo de codorna, com maionese caseira e farofa. serve 3 a 4 pessoas petiscos"><span class="nm"><strong>Picadão Master</strong><small>Picanha, iscas de alcatra, coração, frango e calabresa, fritas, polenta, queijo, pepino, azeitona, cebolinha e ovo de codorna, com maionese caseira e farofa. Serve 3 a 4 pessoas</small></span><b>R$ 99,00</b></li>
+<li data-q="picadão gold picanha, calabresa, iscas de frango, anéis de cebola, fritas e polenta, com maionese caseira e farofa. serve 4 a 5 pessoas petiscos"><span class="nm"><strong>Picadão Gold</strong><small>Picanha, calabresa, iscas de frango, anéis de cebola, fritas e polenta, com maionese caseira e farofa. Serve 4 a 5 pessoas</small></span><b>R$ 109,00</b></li>
+</ul></section>
+<section class="cat" id="c-combos"><h3>Combos <span>10</span></h3><ul>
+<li data-q="combo 1 kids hambúrguer com carne, queijo e maionese, fritas e refri 200ml combos"><span class="nm"><strong>Combo 1 Kids</strong><small>Hambúrguer com carne, queijo e maionese, fritas e refri 200ml</small></span><b class="promo"><s>R$ 26,00</s>R$ 22,00</b></li>
+<li data-q="combo 2 burguer carne hambúrguer, fritas e refri lata combos"><span class="nm"><strong>Combo 2 Burguer Carne</strong><small>Hambúrguer, fritas e refri lata</small></span><b class="promo"><s>R$ 34,00</s>R$ 30,00</b></li>
+<li data-q="combo 3 burguer duplo hambúrguer duplo, fritas e refri 600ml combos"><span class="nm"><strong>Combo 3 Burguer Duplo</strong><small>Hambúrguer duplo, fritas e refri 600ml</small></span><b class="promo"><s>R$ 44,00</s>R$ 40,00</b></li>
+<li data-q="combo 4 xis carne xis, fritas e refri lata combos"><span class="nm"><strong>Combo 4 Xis Carne</strong><small>Xis, fritas e refri lata</small></span><b class="promo"><s>R$ 38,00</s>R$ 35,00</b></li>
+<li data-q="combo 5 xis tudo xis tudo, fritas e refri 600ml combos"><span class="nm"><strong>Combo 5 Xis Tudo</strong><small>Xis Tudo, fritas e refri 600ml</small></span><b class="promo"><s>R$ 54,00</s>R$ 49,00</b></li>
+<li data-q="combo 6 dog simples dog, fritas e refri lata combos"><span class="nm"><strong>Combo 6 Dog Simples</strong><small>Dog, fritas e refri lata</small></span><b class="promo"><s>R$ 32,00</s>R$ 29,00</b></li>
+<li data-q="combo 7 dog duplo dog duplo, fritas e refri 600ml combos"><span class="nm"><strong>Combo 7 Dog Duplo</strong><small>Dog duplo, fritas e refri 600ml</small></span><b class="promo"><s>R$ 42,00</s>R$ 39,00</b></li>
+<li data-q="combo 8 casal 2 hambúrgueres, fritas, calabresa e refri 600ml combos"><span class="nm"><strong>Combo 8 Casal</strong><small>2 hambúrgueres, fritas, calabresa e refri 600ml</small></span><b class="promo"><s>R$ 89,00</s>R$ 75,00</b></li>
+<li data-q="combo 9 família 4 hambúrgueres, fritas e refri 2 litros combos"><span class="nm"><strong>Combo 9 Família</strong><small>4 hambúrgueres, fritas e refri 2 litros</small></span><b class="promo"><s>R$ 109,00</s>R$ 99,00</b></li>
+<li data-q="combo 10 super família 5 xis carne ou frango e refri 2 litros combos"><span class="nm"><strong>Combo 10 Super Família</strong><small>5 xis carne ou frango e refri 2 litros</small></span><b class="promo"><s>R$ 129,00</s>R$ 115,00</b></li>
+</ul></section>
+<section class="cat" id="c-bebidas"><h3>Bebidas <span>9</span></h3><ul>
+<li data-q="refrigerante lata  bebidas"><span class="nm"><strong>Refrigerante lata</strong></span><b class="ask">consulte</b></li>
+<li data-q="refrigerante 600ml  bebidas"><span class="nm"><strong>Refrigerante 600ml</strong></span><b class="ask">consulte</b></li>
+<li data-q="refrigerante 1 litro  bebidas"><span class="nm"><strong>Refrigerante 1 litro</strong></span><b class="ask">consulte</b></li>
+<li data-q="refrigerante 2 litros  bebidas"><span class="nm"><strong>Refrigerante 2 litros</strong></span><b class="ask">consulte</b></li>
+<li data-q="sucos 500ml  bebidas"><span class="nm"><strong>Sucos 500ml</strong></span><b class="ask">consulte</b></li>
+<li data-q="cerveja latão  bebidas"><span class="nm"><strong>Cerveja latão</strong></span><b class="ask">consulte</b></li>
+<li data-q="long neck  bebidas"><span class="nm"><strong>Long neck</strong></span><b class="ask">consulte</b></li>
+<li data-q="água mineral 500ml  bebidas"><span class="nm"><strong>Água mineral 500ml</strong></span><b>R$ 4,00</b></li>
+<li data-q="água mineral com gás 500ml  bebidas"><span class="nm"><strong>Água mineral com gás 500ml</strong></span><b>R$ 4,00</b></li>
+</ul></section>
+<section class="cat" id="c-extras"><h3>Porções individuais e sobremesas <span>15</span></h3><ul>
+<li data-q="arroz 200g  porções individuais e sobremesas"><span class="nm"><strong>Arroz 200g</strong></span><b>R$ 5,00</b></li>
+<li data-q="feijão 200g  porções individuais e sobremesas"><span class="nm"><strong>Feijão 200g</strong></span><b>R$ 5,00</b></li>
+<li data-q="massa 100g  porções individuais e sobremesas"><span class="nm"><strong>Massa 100g</strong></span><b>R$ 5,00</b></li>
+<li data-q="salada  porções individuais e sobremesas"><span class="nm"><strong>Salada</strong></span><b>R$ 5,00</b></li>
+<li data-q="ovo frito (unidade)  porções individuais e sobremesas"><span class="nm"><strong>Ovo frito (unidade)</strong></span><b>R$ 2,50</b></li>
+<li data-q="fritas 150g  porções individuais e sobremesas"><span class="nm"><strong>Fritas 150g</strong></span><b>R$ 8,00</b></li>
+<li data-q="anéis de cebola 100g  porções individuais e sobremesas"><span class="nm"><strong>Anéis de cebola 100g</strong></span><b>R$ 8,00</b></li>
+<li data-q="bife de carne (unidade)  porções individuais e sobremesas"><span class="nm"><strong>Bife de carne (unidade)</strong></span><b>R$ 12,00</b></li>
+<li data-q="filé de frango (unidade)  porções individuais e sobremesas"><span class="nm"><strong>Filé de frango (unidade)</strong></span><b>R$ 9,00</b></li>
+<li data-q="mousse 140g  porções individuais e sobremesas"><span class="nm"><strong>Mousse 140g</strong></span><b>R$ 5,00</b></li>
+<li data-q="pudim 140g  porções individuais e sobremesas"><span class="nm"><strong>Pudim 140g</strong></span><b>R$ 5,00</b></li>
+<li data-q="tortinha 140g  porções individuais e sobremesas"><span class="nm"><strong>Tortinha 140g</strong></span><b>R$ 5,00</b></li>
+<li data-q="gelatina mix 140g  porções individuais e sobremesas"><span class="nm"><strong>Gelatina mix 140g</strong></span><b>R$ 5,00</b></li>
+<li data-q="sagu de vinho 140g  porções individuais e sobremesas"><span class="nm"><strong>Sagu de vinho 140g</strong></span><b>R$ 5,00</b></li>
+<li data-q="tortinha grande 200g  porções individuais e sobremesas"><span class="nm"><strong>Tortinha grande 200g</strong></span><b>R$ 8,00</b></li>
+</ul></section>
+<section class="cat" id="c-bomboniere"><h3>Bomboniere <span>11</span></h3><ul>
+<li data-q="bombom ouro branco  bomboniere"><span class="nm"><strong>Bombom Ouro Branco</strong></span><b>R$ 2,50</b></li>
+<li data-q="bombom amor carioca  bomboniere"><span class="nm"><strong>Bombom Amor Carioca</strong></span><b>R$ 2,50</b></li>
+<li data-q="chokito 32g  bomboniere"><span class="nm"><strong>Chokito 32g</strong></span><b>R$ 6,00</b></li>
+<li data-q="prestígio 38g  bomboniere"><span class="nm"><strong>Prestígio 38g</strong></span><b>R$ 6,00</b></li>
+<li data-q="snickers branco 42g  bomboniere"><span class="nm"><strong>Snickers branco 42g</strong></span><b>R$ 6,00</b></li>
+<li data-q="kit kat 41,5g  bomboniere"><span class="nm"><strong>Kit Kat 41,5g</strong></span><b>R$ 6,00</b></li>
+<li data-q="kit kat branco 41,5g  bomboniere"><span class="nm"><strong>Kit Kat branco 41,5g</strong></span><b>R$ 6,00</b></li>
+<li data-q="stikadinho 70g  bomboniere"><span class="nm"><strong>Stikadinho 70g</strong></span><b>R$ 9,99</b></li>
+<li data-q="napolitano 70g  bomboniere"><span class="nm"><strong>Napolitano 70g</strong></span><b>R$ 9,99</b></li>
+<li data-q="trident (morango, tutti-frutti, menta ou canela)  bomboniere"><span class="nm"><strong>Trident (morango, tutti-frutti, menta ou canela)</strong></span><b>R$ 5,00</b></li>
+<li data-q="halls (preto, azul, verde ou morango)  bomboniere"><span class="nm"><strong>Halls (preto, azul, verde ou morango)</strong></span><b>R$ 3,00</b></li>
+</ul></section>
+    <div class="empty" id="empty" hidden><b>Nenhum item encontrado.</b><p class="soft">Tente outra palavra, como “frango” ou “dog”.</p></div>
+    <p class="note">Preços da loja online do Stuart. Itens marcados “consulte” têm preço informado no pedido. Pedido mínimo para entrega: R$ 15.</p>
+  </div>
+</section>
+
+<section class="band" id="pagamento">
+  <div class="wrap pay">
+    <div>
+      <h2>Aceita vale-refeição</h2>
+      <p class="soft" style="margin-top:var(--s4);max-width:44ch">Pague o almoço com o vale da empresa, no cartão, no PIX ou em dinheiro.</p>
+    </div>
+    <div class="chips" aria-label="Formas de pagamento">
+      <span class="k">PIX</span><span class="k">Dinheiro</span><span>Visa</span><span>Mastercard</span><span>Elo</span><span>Hipercard</span><span>VR Refeição</span><span>VR Alimentação</span><span>Ticket Restaurante</span><span>Ticket Alimentação</span><span>Sodexo Refeição</span><span>Alelo Refeição</span><span>Alelo Alimentação</span><span>Banricompras</span><span>Banricard</span>
+    </div>
+  </div>
+</section>
+
+<section class="band rv" id="avaliacoes">
+  <div class="wrap">
+    <div class="head">
+      <h2>Quem almoça, volta</h2>
+      <div class="score"><span class="n">4,4</span><div><div class="st" aria-label="Nota 4,4 de 5">★★★★★</div><span class="t">298 avaliações no Google</span></div></div>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>“Bom lugar, ótimo ambiente, ótima comida e preço justo.”</blockquote><figcaption><b>Cliente</b>, avaliação no Google</figcaption></figure>
+      <figure><blockquote>“Baita opção de lanches e refeições no Porto Seco.”</blockquote><figcaption><b>Cliente</b>, avaliação no Google</figcaption></figure>
+      <figure><blockquote>“Comida muito boa, atendimento top, na sexta serve churrasco, carne macia e deliciosa.”</blockquote><figcaption><b>Fabio F.</b>, no Google</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="onde">
+  <div class="wrap onde">
+    <div>
+      <h2>No Porto Seco</h2>
+      <dl>
+        <div><dt>Endereço</dt><dd>Av. Plínio Kroeff, 1975, Rubem Berta<br>Porto Alegre, RS, 91150-170</dd></div>
+        <div><dt>Horário</dt><dd>Fecha às 15h e reabre às 18h</dd></div>
+        <div><dt>WhatsApp e telefone</dt><dd><a href="https://wa.me/5551986832917" target="_blank" rel="noopener">(51) 98683-2917</a></dd></div>
+        <div><dt>Atendimento</dt><dd>No local, para viagem e entrega</dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Stuart+Restaurante+E+Lancheria+Av.+Pl%C3%ADnio+Kroeff+1975+Porto+Alegre" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        <a class="btn btn-ghost" href="https://waze.com/ul?q=Av.%20Pl%C3%ADnio%20Kroeff%2C%201975%20Porto%20Alegre&amp;navigate=yes" target="_blank" rel="noopener">Ir com Waze</a>
+      </div>
+    </div>
+    <a class="mapcard" href="https://www.google.com/maps/search/?api=1&amp;query=Stuart+Restaurante+E+Lancheria+Av.+Pl%C3%ADnio+Kroeff+1975+Porto+Alegre" target="_blank" rel="noopener" aria-label="Abrir o Stuart no Google Maps">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="300" fill="#111111"/>
+        <g stroke="#1F1F1F" stroke-width="7" fill="none"><path d="M-20 60 L420 40"/><path d="M-20 270 L420 260"/><path d="M60 -20 L40 320"/><path d="M340 -20 L360 320"/></g>
+        <g stroke="#2C2C2C" stroke-width="18" fill="none" stroke-linecap="round"><path d="M-20 200 L420 110"/><path d="M150 -20 L230 320"/></g>
+        <path d="M-20 200 L420 110" stroke="#D66F08" stroke-width="2" opacity=".75"/>
+        <text x="30" y="182" font-family="Archivo, sans-serif" font-size="13" font-weight="700" fill="#8A847E" transform="rotate(-11.5 30 182)">Av. Plínio Kroeff</text>
+      </svg>
+      <div class="pin"><img src="img/logo-stuart.png" alt="" width="72" height="72"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 0h18L9 14z" fill="#C9A15A"/></svg></div>
+      <span class="open">Abrir no Google Maps</span>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo-stuart.png" alt="" width="52" height="52"><b>STUART<small>Desde 2016</small></b></a>
+    <p>Av. Plínio Kroeff, 1975, Rubem Berta, Porto Alegre, RS<br>(51) 98683-2917 | <a href="https://pedido.anota.ai/loja/stuartrestaurante" target="_blank" rel="noopener">pedido online</a></p>
+    <p>© <span id="ano">2026</span> Stuart Restaurante e Lancheria</p>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/5551986832917?text=Ol%C3%A1%2C%20Stuart!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
+
+<script>
+{
+  const q=document.getElementById('q'),cats=[...document.querySelectorAll('.cat')],empty=document.getElementById('empty');
+  const norm=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  const items=cats.map(c=>[...c.querySelectorAll('li')].map(li=>({li,key:norm(li.dataset.q)})));
+  q.addEventListener('input',()=>{
+    const t=norm(q.value.trim());let total=0;
+    cats.forEach((c,i)=>{let n=0;items[i].forEach(({li,key})=>{const ok=!t||key.includes(t);li.hidden=!ok;if(ok)n++});c.hidden=n===0;total+=n});
+    empty.hidden=total>0;
+  });
+  const links=[...document.querySelectorAll('.cats a')],bar=document.querySelector('.cats'),tools=document.querySelector('.tools'),nav=document.querySelector('.nav');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let lock=0;
+  const mark=id=>links.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on){const l=a.offsetLeft-(bar.clientWidth-a.offsetWidth)/2;bar.scrollTo({left:Math.max(0,l),behavior:reduce?'auto':'smooth'})}});
+  links.forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();
+    const id=a.getAttribute('href').slice(1),sec=document.getElementById(id);
+    if(sec.hidden){q.value='';q.dispatchEvent(new Event('input'))}
+    const off=nav.offsetHeight+tools.offsetHeight+28;
+    const y=sec.getBoundingClientRect().top+scrollY-off;
+    mark(id);lock=Date.now()+900;
+    scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+    history.replaceState(null,'','#'+id);
+  }));
+  addEventListener('scroll',()=>{
+    if(Date.now()<lock)return;
+    const off=nav.offsetHeight+tools.offsetHeight+80;let cur=null;
+    for(const c of cats){if(!c.hidden&&c.getBoundingClientRect().top<=off)cur=c}
+    if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const vis=cats.filter(c=>!c.hidden&&c.getBoundingClientRect().top<innerHeight);if(vis.length)cur=cur||vis[vis.length-1]}
+    if(cur&&!links.find(a=>a.classList.contains('on')&&a.getAttribute('href')==='#'+cur.id))mark(cur.id);
+  },{passive:true});
+  document.getElementById('ano').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
